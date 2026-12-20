@@ -1,0 +1,59 @@
+# Build & Maven
+target/
+.mvn/timing.properties
+*.class
+*.jar
+*.war
+*.ear
+!**/src/**/target/
+
+# Logs & local data
+*.log
+logs/
+data/
+pgdata/
+kafka-data/
+*.sql
+*.dump
+*.sqlite*
+*.db
+
+# Environment & secrets
+.env
+.env.*
+!.env.example
+*.pem
+*.key
+*.p12
+*.pfx
+*.jks
+*.keystore
+*.crt
+*.cer
+*.der
+*secret*
+*credential*
+secrets/
+
+# IDEs & editors
+.idea/
+*.iml
+*.ipr
+*.iws
+.vscode/*
+!.vscode/settings.json
+!.vscode/extensions.json
+.classpath
+.project
+.settings/
+*.swp
+*.swo
+*~
+
+# OS & temp
+.DS_Store
+Thumbs.db
+*.tmp
+*.bak
+*.orig
+*.coverage

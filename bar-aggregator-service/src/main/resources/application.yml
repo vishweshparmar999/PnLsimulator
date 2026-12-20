@@ -1,0 +1,10 @@
+server:
+  port: 8082
+
+spring:
+  kafka:
+    bootstrap-servers: localhost:9092
+    consumer:
+      group-id: bar-aggregator-v1
+      auto-offset-reset: earliest
+      enable-auto-commit: false

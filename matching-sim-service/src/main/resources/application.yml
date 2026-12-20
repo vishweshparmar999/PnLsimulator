@@ -1,0 +1,14 @@
+server:
+  port: 8085
+
+matching:
+  default-fee: 1.50
+  slippage-bps: 2
+
+spring:
+  kafka:
+    bootstrap-servers: localhost:9092
+    consumer:
+      group-id: matching-sim-v1
+      auto-offset-reset: earliest
+      enable-auto-commit: false

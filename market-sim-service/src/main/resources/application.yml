@@ -1,0 +1,16 @@
+server:
+  port: 8081
+
+algo:
+  engine:
+    mode: ${ENGINE_MODE:SIMULATION_ONLY}
+  replay:
+    default-csv-path: ${REPLAY_CSV_PATH:infra/sample-data/sample_ticks.csv}
+    delay-ms: ${REPLAY_DELAY_MS:100}
+
+spring:
+  kafka:
+    bootstrap-servers: ${KAFKA_BOOTSTRAP_SERVERS:localhost:9092}
+    producer:
+      key-serializer: org.apache.kafka.common.serialization.StringSerializer
+      value-serializer: org.springframework.kafka.support.serializer.JsonSerializer
