@@ -1,8 +1,9 @@
-# algo-engine
+# PnL Simulator
 
-An event-driven, simulation-only algorithmic trading sandbox built with Java 21,
-Spring Boot, Kafka, and PostgreSQL. It replays synthetic market data and models
-parts of a trading workflow. It does not connect to a real exchange.
+An event-driven trading and profit-and-loss (PnL) simulation sandbox built with
+Java 21, Spring Boot, Kafka, and PostgreSQL. It replays synthetic market data
+and models parts of a trading workflow, including simulated executions and
+portfolio positions. It does not connect to a real exchange.
 
 > **For experimentation only.** Use synthetic data, not real money or sensitive
 > information. This project is not financial advice or production-ready software.
